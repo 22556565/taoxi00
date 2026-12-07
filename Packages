@@ -5,11 +5,11 @@ Maintainer: 搬运工
 Installed-Size: 7344
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/byg.iosios.net.carbridge15-rootless_2.0.15_iphoneos-arm64.deb
+Filename: ./debs/CarBridge-Rootless-2.0.15-iphoneos-arm64.deb
 Size: 446600
-MD5sum: 0403df4c06da13a91574e9d43d69ba22
-SHA1: c153f4e1b0a070f2a8dd81d625914cb898d30dc8
-SHA256: 935039eb9ad241fe2ef23e2e8f6ea1f6ba6773f954489c244f3ef9f5dee16fa2
+MD5sum: 7a7cab5ab0f632d61a9ae46e23b585dc
+SHA1: 37b4fe69ed152f2da60cf5a8e3d06f39b5c05ac6
+SHA256: dfceaa28ac4e8b9f3d3cc1049e21a8743fdc332335d9c7239770c693b6044398
 Section: 系统增强
 Description: Open any app in CarPlay!此版为破解版，让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，好像是有点贵，但是有能力的请支持正版！使用中有问题可以加群反馈，等待更新，也可直接入手正版哈，搬运工源只为免费搬运！旧版本在搬运工群文件里，新版本有问题的话，请手动降级回旧版本！不支持半越狱！
 Author: leftyfl1p
@@ -24,11 +24,11 @@ Maintainer: 搬运工
 Installed-Size: 7344
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: ./debs/CarBridge-Rootless-2.0.15-iphoneos-arm64.deb
+Filename: ./debs/byg.iosios.net.carbridge15-rootless_2.0.15_iphoneos-arm64.deb
 Size: 446600
-MD5sum: 7a7cab5ab0f632d61a9ae46e23b585dc
-SHA1: 37b4fe69ed152f2da60cf5a8e3d06f39b5c05ac6
-SHA256: dfceaa28ac4e8b9f3d3cc1049e21a8743fdc332335d9c7239770c693b6044398
+MD5sum: 0403df4c06da13a91574e9d43d69ba22
+SHA1: c153f4e1b0a070f2a8dd81d625914cb898d30dc8
+SHA256: 935039eb9ad241fe2ef23e2e8f6ea1f6ba6773f954489c244f3ef9f5dee16fa2
 Section: 系统增强
 Description: Open any app in CarPlay!此版为破解版，让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，好像是有点贵，但是有能力的请支持正版！使用中有问题可以加群反馈，等待更新，也可直接入手正版哈，搬运工源只为免费搬运！旧版本在搬运工群文件里，新版本有问题的话，请手动降级回旧版本！不支持半越狱！
 Author: leftyfl1p
@@ -290,7 +290,7 @@ Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 540
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/ScreenShell Pro-5.2.0-61.deb
+Filename: ./debs/ScreenShell Pro-5.2.0-61 (1).deb
 Size: 67960
 MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
@@ -312,7 +312,7 @@ Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 540
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/ScreenShell Pro-5.2.0-61 (1).deb
+Filename: ./debs/ScreenShell Pro-5.2.0-61.deb
 Size: 67960
 MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
@@ -442,22 +442,6 @@ Name: floatingView
 
 Package: com.be-huge.floating-view
 Version: 1.6.0-6
-Architecture: iphoneos-arm64
-Maintainer: be-huge
-Installed-Size: 3360
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
-Size: 660352
-MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
-SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
-SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
-Section: Tweaks
-Description: 分屏，不必太复杂，一切从简即可。
-Author: be-huge
-Name: floatingView
-
-Package: com.be-huge.floating-view
-Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 3360
@@ -468,6 +452,22 @@ Size: 1771730
 MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
 SHA1: 0036b0f68922138498230c48df959572383a651a
 SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
+Section: Tweaks
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
+
+Package: com.be-huge.floating-view
+Version: 1.6.0-6
+Architecture: iphoneos-arm64
+Maintainer: be-huge
+Installed-Size: 3360
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 660352
+MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
+SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
+SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
 Section: Tweaks
 Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
@@ -529,7 +529,7 @@ Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 1256
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/com.be-huge.tie-gesture-advance_1.1.2_iphoneos-arm64e.deb
+Filename: ./debs/TieGesture-rootless(收费版)-1.1.2-iphoneos-arm64e.deb
 Size: 244244
 MD5sum: 35ab447eee7ad861d1dfe952abe5d81e
 SHA1: a5f943439a8b7c904bb2d94ab0f4f51a68f0d9cf
@@ -545,7 +545,7 @@ Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 1256
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/TieGesture-rootless(收费版)-1.1.2-iphoneos-arm64e.deb
+Filename: ./debs/com.be-huge.tie-gesture-advance_1.1.2_iphoneos-arm64e.deb
 Size: 244244
 MD5sum: 35ab447eee7ad861d1dfe952abe5d81e
 SHA1: a5f943439a8b7c904bb2d94ab0f4f51a68f0d9cf
@@ -833,7 +833,7 @@ Architecture: iphoneos-arm64
 Maintainer: simon
 Installed-Size: 428
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: ./debs/com.simon.ccmusic_1.0.5_iphoneos-arm64.deb
+Filename: ./debs/控制中心音乐模块动画-1.0.5-iphoneos-arm64.deb
 Size: 28812
 MD5sum: 937a5058e592ac9c39e6c105fca4bfc7
 SHA1: c1f7b8bcbaf2cb2a788d62dc6949959147d6608d
@@ -851,7 +851,7 @@ Architecture: iphoneos-arm64
 Maintainer: simon
 Installed-Size: 428
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: ./debs/控制中心音乐模块动画-1.0.5-iphoneos-arm64.deb
+Filename: ./debs/com.simon.ccmusic_1.0.5_iphoneos-arm64.deb
 Size: 28812
 MD5sum: 937a5058e592ac9c39e6c105fca4bfc7
 SHA1: c1f7b8bcbaf2cb2a788d62dc6949959147d6608d
@@ -1032,7 +1032,7 @@ MD5sum: 7162274a0ca4307258409dfc73f6379c
 SHA1: 22f254ec19d2d0ba6a3b9ea345114c9ce869bc51
 SHA256: 3f29a05b4068d6fbbeac4a713eac56058b6a20bfeba5ddbe61d584e2ed0b2a9c
 Section: 越狱插件
-Description: 自定义通知横幅
+Description: 自定义通知横�
 Author: b4db1r3
 Icon: https://sini921.github.io/repo/sileodepiction/icon/kuku.png
 Name: KuKu Reborn(rootless)
@@ -1241,7 +1241,7 @@ Architecture: iphoneos-arm64
 Maintainer: 苏苏
 Installed-Size: 628
 Depends: com.opa334.ccsupport
-Filename: ./debs/ss.deb
+Filename: ./debs/ss3.deb
 Size: 86792
 MD5sum: ebda2b1b092c499a7fb954e9f07e5915
 SHA1: 8ae56b7636694f6fb4dd195060e063431b97edb7
@@ -1258,7 +1258,7 @@ Architecture: iphoneos-arm64
 Maintainer: 苏苏
 Installed-Size: 628
 Depends: com.opa334.ccsupport
-Filename: ./debs/ss3.deb
+Filename: ./debs/ss.deb
 Size: 86792
 MD5sum: ebda2b1b092c499a7fb954e9f07e5915
 SHA1: 8ae56b7636694f6fb4dd195060e063431b97edb7
@@ -1394,6 +1394,63 @@ Description: 为控制中心模块添加自定义 GIF 动画图标和视频背�
 Author: ZuoTian
 Icon: https://i.imgs.ovh/2026/09/18/25b589ca00c101bd98d8d9abb2688da0.png
 Name: 控制中心动态
+
+Package: com.taoxi.touchclicker
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Taoxi
+Installed-Size: 460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.0.3-roothide-iphoneos-arm64e.deb
+Size: 82698
+MD5sum: cff7d9a3808a4e4af31774894de6e37e
+SHA1: babbfb9e6316eb2e9ca6bb1c3a95f0817235e535
+SHA256: cfb7fecb494d6f327c5e6b168654b7247d255b50c4e720c39ae0c5b6d92c3b1e
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
+Package: com.taoxi.touchclicker
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: Taoxi
+Installed-Size: 460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.0.3-rootless-iphoneos-arm64.deb
+Size: 82646
+MD5sum: db29870d55395dc1c61e907409004204
+SHA1: d35743ce140c4398bc99dbc1107d0bb096ae87a9
+SHA256: b82ce5972d6649c1538e1f836e39fafaf2d0ca2d3a02eb94b65ccdf05199fb59
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
+Package: com.taoxi.touchclicker
+Version: 0.0.3
+Architecture: iphoneos-arm
+Maintainer: Taoxi
+Installed-Size: 460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.0.3-rootful-iphoneos-arm.deb
+Size: 82604
+MD5sum: aa69e3c60341b26a07eccc3bc91a85ad
+SHA1: edcbf654e9f4e68e06d96a084951366455bce4e3
+SHA256: 4fb3aac8f5e35c916ed44b7152ebdf6511094cff33a321a133c25d2664da80bc
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
 
 Package: com.wkk.Systemxxxxx
 Version: 1.2-2
@@ -1731,7 +1788,7 @@ Description: 把你的HomeBar变成玉米！
  * Change your HomeBar into corn!
 Author: Wes <wes.hamster@gmail.com>
 Icon: https://TrollStoreX.Github.io/sileodepiction/CornBar/icon.png
-Name: CornBar 玉米手势横杠
+Name: CornBar 玉米手势横�
 Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/CornBar/js.json
 
 Package: de.finngaida.daynightswitchs
