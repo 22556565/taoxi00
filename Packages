@@ -1452,6 +1452,63 @@ Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
 Name: TouchClicker
 Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
 
+Package: com.taoxi.touchclicker
+Version: 0.1.2
+Architecture: iphoneos-arm
+Maintainer: Taoxi
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.1.2-rootful-iphoneos-arm.deb
+Size: 127360
+MD5sum: 414638077919f0e28e0e6d97d20a4d8c
+SHA1: 2fb30fd315312c521474055947d958f93005fd43
+SHA256: eb8bc7f83296c93cee2bf12ee5bcdb2d8b2174355c7a9104a05cc956fd274294
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
+Package: com.taoxi.touchclicker
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Maintainer: Taoxi
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.1.2-roothide-iphoneos-arm64e.deb
+Size: 127442
+MD5sum: 13105154b8a490e7b6a102210acd5efb
+SHA1: 85a6a7cf9eb77054b8a92f72a8cb5e1ee1a25aa5
+SHA256: e5501b21ae0910d637e7d502474c39949406633d2fae2df83583164c1f9b0bbb
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
+Package: com.taoxi.touchclicker
+Version: 0.1.2
+Architecture: iphoneos-arm64
+Maintainer: Taoxi
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.1.2-rootless-iphoneos-arm64.deb
+Size: 127344
+MD5sum: 9bc5a4001c169cc457c27f8616fb35e7
+SHA1: 4368540038ea2b7f7b4f100f18421a9efee28da2
+SHA256: cb8f95e5b09a229a5164eae84c947abbc7e7e4170144c03f4c227970d23af344
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
 Package: com.wkk.Systemxxxxx
 Version: 1.2-2
 Architecture: iphoneos-arm64
