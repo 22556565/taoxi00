@@ -157,7 +157,7 @@ Architecture: iphoneos-arm64e
 Maintainer: macOS
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.OldAbi_0.0.2_iphoneos-arm64e (1).deb
+Filename: ./debs/com.OldAbi_0.0.2_iphoneos-arm64e.deb
 Size: 173788
 MD5sum: 76e90c6cacb380d044f30985fafa34a1
 SHA1: ca959f04627bca6ba32f16590c0842b63270257e
@@ -173,7 +173,7 @@ Architecture: iphoneos-arm64e
 Maintainer: macOS
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.OldAbi_0.0.2_iphoneos-arm64e.deb
+Filename: ./debs/com.OldAbi_0.0.2_iphoneos-arm64e (1).deb
 Size: 173788
 MD5sum: 76e90c6cacb380d044f30985fafa34a1
 SHA1: ca959f04627bca6ba32f16590c0842b63270257e
@@ -290,7 +290,7 @@ Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 540
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/ScreenShell Pro-5.2.0-61 (1).deb
+Filename: ./debs/ScreenShell Pro-5.2.0-61.deb
 Size: 67960
 MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
@@ -312,7 +312,7 @@ Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 540
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/ScreenShell Pro-5.2.0-61.deb
+Filename: ./debs/ScreenShell Pro-5.2.0-61 (1).deb
 Size: 67960
 MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
@@ -381,7 +381,7 @@ Architecture: iphoneos-arm64
 Maintainer: be-huge
 Installed-Size: 1112
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/com.be-huge.bullet_1.0.7_iphoneos-arm64.deb
+Filename: ./debs/bullet-rootless-1.0.7-iphoneos-arm64.deb
 Size: 211050
 MD5sum: bf3db2e96b833c8da1d648d4a16c67b9
 SHA1: d1d1869a788f23bf5fb21390cb1a5d020934528a
@@ -397,7 +397,7 @@ Architecture: iphoneos-arm64
 Maintainer: be-huge
 Installed-Size: 1112
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/bullet-rootless-1.0.7-iphoneos-arm64.deb
+Filename: ./debs/com.be-huge.bullet_1.0.7_iphoneos-arm64.deb
 Size: 211050
 MD5sum: bf3db2e96b833c8da1d648d4a16c67b9
 SHA1: d1d1869a788f23bf5fb21390cb1a5d020934528a
@@ -442,6 +442,22 @@ Name: floatingView
 
 Package: com.be-huge.floating-view
 Version: 1.6.0-6
+Architecture: iphoneos-arm64
+Maintainer: be-huge
+Installed-Size: 3360
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 660352
+MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
+SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
+SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
+Section: Tweaks
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
+
+Package: com.be-huge.floating-view
+Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 3360
@@ -452,22 +468,6 @@ Size: 1771730
 MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
 SHA1: 0036b0f68922138498230c48df959572383a651a
 SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
-Section: Tweaks
-Description: 分屏，不必太复杂，一切从简即可。
-Author: be-huge
-Name: floatingView
-
-Package: com.be-huge.floating-view
-Version: 1.6.0-6
-Architecture: iphoneos-arm64
-Maintainer: be-huge
-Installed-Size: 3360
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
-Size: 660352
-MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
-SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
-SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
 Section: Tweaks
 Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
@@ -529,7 +529,7 @@ Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 1256
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/TieGesture-rootless(收费版)-1.1.2-iphoneos-arm64e.deb
+Filename: ./debs/com.be-huge.tie-gesture-advance_1.1.2_iphoneos-arm64e.deb
 Size: 244244
 MD5sum: 35ab447eee7ad861d1dfe952abe5d81e
 SHA1: a5f943439a8b7c904bb2d94ab0f4f51a68f0d9cf
@@ -545,7 +545,7 @@ Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 1256
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: ./debs/com.be-huge.tie-gesture-advance_1.1.2_iphoneos-arm64e.deb
+Filename: ./debs/TieGesture-rootless(收费版)-1.1.2-iphoneos-arm64e.deb
 Size: 244244
 MD5sum: 35ab447eee7ad861d1dfe952abe5d81e
 SHA1: a5f943439a8b7c904bb2d94ab0f4f51a68f0d9cf
@@ -833,7 +833,7 @@ Architecture: iphoneos-arm64
 Maintainer: simon
 Installed-Size: 428
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: ./debs/控制中心音乐模块动画-1.0.5-iphoneos-arm64.deb
+Filename: ./debs/com.simon.ccmusic_1.0.5_iphoneos-arm64.deb
 Size: 28812
 MD5sum: 937a5058e592ac9c39e6c105fca4bfc7
 SHA1: c1f7b8bcbaf2cb2a788d62dc6949959147d6608d
@@ -851,7 +851,7 @@ Architecture: iphoneos-arm64
 Maintainer: simon
 Installed-Size: 428
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: ./debs/com.simon.ccmusic_1.0.5_iphoneos-arm64.deb
+Filename: ./debs/控制中心音乐模块动画-1.0.5-iphoneos-arm64.deb
 Size: 28812
 MD5sum: 937a5058e592ac9c39e6c105fca4bfc7
 SHA1: c1f7b8bcbaf2cb2a788d62dc6949959147d6608d
@@ -1396,54 +1396,16 @@ Icon: https://i.imgs.ovh/2026/09/18/25b589ca00c101bd98d8d9abb2688da0.png
 Name: 控制中心动态
 
 Package: com.taoxi.touchclicker
-Version: 0.0.3
+Version: 0.1.2
 Architecture: iphoneos-arm64e
 Maintainer: Taoxi
-Installed-Size: 460
+Installed-Size: 692
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/TouchClicker-0.0.3-roothide-iphoneos-arm64e.deb
-Size: 82698
-MD5sum: cff7d9a3808a4e4af31774894de6e37e
-SHA1: babbfb9e6316eb2e9ca6bb1c3a95f0817235e535
-SHA256: cfb7fecb494d6f327c5e6b168654b7247d255b50c4e720c39ae0c5b6d92c3b1e
-Section: Taoxi-Tweaks
-Homepage: https://22556565.github.io/taoxi00
-Description: 如果注定无缘，那相遇的意义是
-Author: Taoxi
-Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
-Name: TouchClicker
-Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
-
-Package: com.taoxi.touchclicker
-Version: 0.0.3
-Architecture: iphoneos-arm64
-Maintainer: Taoxi
-Installed-Size: 460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/TouchClicker-0.0.3-rootless-iphoneos-arm64.deb
-Size: 82646
-MD5sum: db29870d55395dc1c61e907409004204
-SHA1: d35743ce140c4398bc99dbc1107d0bb096ae87a9
-SHA256: b82ce5972d6649c1538e1f836e39fafaf2d0ca2d3a02eb94b65ccdf05199fb59
-Section: Taoxi-Tweaks
-Homepage: https://22556565.github.io/taoxi00
-Description: 如果注定无缘，那相遇的意义是
-Author: Taoxi
-Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
-Name: TouchClicker
-Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
-
-Package: com.taoxi.touchclicker
-Version: 0.0.3
-Architecture: iphoneos-arm
-Maintainer: Taoxi
-Installed-Size: 460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/TouchClicker-0.0.3-rootful-iphoneos-arm.deb
-Size: 82604
-MD5sum: aa69e3c60341b26a07eccc3bc91a85ad
-SHA1: edcbf654e9f4e68e06d96a084951366455bce4e3
-SHA256: 4fb3aac8f5e35c916ed44b7152ebdf6511094cff33a321a133c25d2664da80bc
+Filename: ./debs/TouchClicker-0.1.2-roothide-iphoneos-arm64e.deb
+Size: 127442
+MD5sum: 13105154b8a490e7b6a102210acd5efb
+SHA1: 85a6a7cf9eb77054b8a92f72a8cb5e1ee1a25aa5
+SHA256: e5501b21ae0910d637e7d502474c39949406633d2fae2df83583164c1f9b0bbb
 Section: Taoxi-Tweaks
 Homepage: https://22556565.github.io/taoxi00
 Description: 如果注定无缘，那相遇的意义是
@@ -1463,25 +1425,6 @@ Size: 127360
 MD5sum: 414638077919f0e28e0e6d97d20a4d8c
 SHA1: 2fb30fd315312c521474055947d958f93005fd43
 SHA256: eb8bc7f83296c93cee2bf12ee5bcdb2d8b2174355c7a9104a05cc956fd274294
-Section: Taoxi-Tweaks
-Homepage: https://22556565.github.io/taoxi00
-Description: 如果注定无缘，那相遇的意义是
-Author: Taoxi
-Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
-Name: TouchClicker
-Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
-
-Package: com.taoxi.touchclicker
-Version: 0.1.2
-Architecture: iphoneos-arm64e
-Maintainer: Taoxi
-Installed-Size: 692
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/TouchClicker-0.1.2-roothide-iphoneos-arm64e.deb
-Size: 127442
-MD5sum: 13105154b8a490e7b6a102210acd5efb
-SHA1: 85a6a7cf9eb77054b8a92f72a8cb5e1ee1a25aa5
-SHA256: e5501b21ae0910d637e7d502474c39949406633d2fae2df83583164c1f9b0bbb
 Section: Taoxi-Tweaks
 Homepage: https://22556565.github.io/taoxi00
 Description: 如果注定无缘，那相遇的意义是
@@ -1765,7 +1708,7 @@ Architecture: iphoneos-arm64
 Maintainer: Charlie Leung
 Installed-Size: 4460
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
-Filename: ./debs/com.wkk.trollopenjb_1.3.7_iphoneos-arm64.deb
+Filename: ./debs/TrollOpen-1.3.7-iphoneos-arm64.deb
 Size: 1121168
 MD5sum: 42e6e0856334fd53b8c551b23bbca823
 SHA1: bb99613e74b87bd495d0faffdac5ab503a5a8f3c
@@ -1782,7 +1725,7 @@ Architecture: iphoneos-arm64
 Maintainer: Charlie Leung
 Installed-Size: 4460
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
-Filename: ./debs/TrollOpen-1.3.7-iphoneos-arm64.deb
+Filename: ./debs/com.wkk.trollopenjb_1.3.7_iphoneos-arm64.deb
 Size: 1121168
 MD5sum: 42e6e0856334fd53b8c551b23bbca823
 SHA1: bb99613e74b87bd495d0faffdac5ab503a5a8f3c
