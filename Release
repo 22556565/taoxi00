@@ -1,8 +1,8 @@
-Origin: taoxi00
-Label: taoxi00 越狱源
+Origin:                Taoxi's 🏠
+Label:                Taoxi's 🏠
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: taoxi00 repository
+Description: Personal jailbreak package source
