@@ -63,7 +63,7 @@ jobs:
             printf '\u200a%.0s' {1..15}
             printf "Taoxi's \U0001F3E0\n"
             printf 'Label: '
-            printf '\u200a%.0s' {1..15}
+            printf '\u200a%.0s' {1..16}
             printf "Taoxi's \U0001F3E0\n"
             echo "Suite: stable"
             echo "Version: 1.0"
