@@ -59,15 +59,18 @@ jobs:
           bzip2 -9 -c Packages > Packages.bz2
           gzip -9 -c Packages > Packages.gz
           {
-            echo "Origin: taoxi00"
-            echo "Label: taoxi00 \u8d8a\u72f1\u6e90"
+            printf 'Origin: '
+            printf '\u200a%.0s' {1..15}
+            printf "Taoxi's \U0001F3E0\n"
+            printf 'Label: '
+            printf '\u200a%.0s' {1..15}
+            printf "Taoxi's \U0001F3E0\n"
             echo "Suite: stable"
             echo "Version: 1.0"
             echo "Codename: ios"
             echo "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e"
             echo "Components: main"
-            echo "Description: taoxi00 repository"
-            echo "Date: $(date -u '+%a, %d %b %Y %H:%M:%S UTC')"
+            echo "Description: Personal jailbreak package source"
           } > Release
           echo "entries: $(grep -c '^Package: ' Packages || true)"
 
