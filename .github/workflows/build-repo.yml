@@ -1,0 +1,76 @@
+name: Build package index
+
+on:
+  push:
+    branches: [main]
+    paths: ["debs/**"]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 18 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-repo
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Debounce
+        if: github.event_name == 'push'
+        run: sleep 90
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Latest commit still has debs? (else skip)
+        id: check
+        shell: bash
+        run: |
+          latest=$(git ls-remote origin main | cut -f1)
+          git fetch --depth=1 origin main -q
+          git reset --hard origin/main -q
+          n=$(ls debs/*.deb 2>/dev/null | wc -l)
+          echo "debs=$n"
+          echo "count=$n" >> $GITHUB_OUTPUT
+      - name: Install dpkg tools
+        if: steps.check.outputs.count != '0'
+        run: |
+          set -Eeuo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends dpkg-dev binutils bzip2 gzip xz-utils
+      - name: Build Packages + Release
+        if: steps.check.outputs.count != '0'
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          chmod 755 ./debs; find ./debs -type f -name '*.deb' -exec chmod 644 {} +
+          rm -f Packages Packages.bz2 Packages.gz
+          dpkg-scanpackages -m ./debs /dev/null > Packages
+          bzip2 -9 -c Packages > Packages.bz2
+          gzip -9 -c Packages > Packages.gz
+          {
+            echo "Origin: taoxi00"
+            echo "Label: taoxi00 越狱源"
+            echo "Suite: stable"
+            echo "Version: 1.0"
+            echo "Codename: ios"
+            echo "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e"
+            echo "Components: main"
+            echo "Description: taoxi00 repository"
+            echo "Date: $(date -u '+%a, %d %b %Y %H:%M:%S UTC')"
+          } > Release
+          echo "entries: $(grep -c '^Package: ' Packages)"
+      - name: Commit
+        if: steps.check.outputs.count != '0'
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.bz2 Packages.gz Release
+          if git diff --cached --quiet; then echo "up to date"; exit 0; fi
+          git commit -m "Update package index"
+          git push origin HEAD:main
