@@ -4,9 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "Packages"
-      - "Packages.gz"
-      - "Packages.bz2"
+      - "Packages*"
       - "Release"
       - "index.html"
       - "sileo-featured.json"
@@ -42,10 +40,9 @@ jobs:
         run: |
           sleep 20
           for i in 1 2 3 4 5; do
-            n=$(gh api "repos/${{ github.repository }}/actions/runs/$RUN_ID/artifacts" --jq '[.artifacts[] | select(.name=="github-pages")] | length' 2>/dev/null || echo 0)
             sz=$(gh api "repos/${{ github.repository }}/actions/runs/$RUN_ID/artifacts" --jq '[.artifacts[] | select(.name=="github-pages") | .size_in_bytes] | add // 0' 2>/dev/null || echo 0)
-            echo "attempt $i: artifact count=$n size=$sz"
-            if [ "$n" -ge 1 ] && [ "$sz" -gt 0 ]; then exit 0; fi
+            echo "attempt $i: artifact size=$sz"
+            if [ "$sz" -gt 0 ]; then exit 0; fi
             sleep 10
           done
           echo "artifact still not visible, continuing anyway"
