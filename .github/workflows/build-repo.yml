@@ -28,7 +28,7 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Pull latest main
+      - name: Pull latest main and count debs
         id: check
         shell: bash
         run: |
@@ -48,7 +48,6 @@ jobs:
           sudo apt-get install -y --no-install-recommends dpkg-dev binutils bzip2 gzip xz-utils
 
       - name: Build Packages + Release
-        if: steps.check.outputs.count != '0'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -71,11 +70,11 @@ jobs:
             echo "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e"
             echo "Components: main"
             echo "Description: Personal jailbreak package source"
+            echo "Date: $(date -u '+%a, %d %b %Y %H:%M:%S UTC')"
           } > Release
           echo "entries: $(grep -c '^Package: ' Packages || true)"
 
       - name: Commit
-        if: steps.check.outputs.count != '0'
         shell: bash
         run: |
           set -Eeuo pipefail
