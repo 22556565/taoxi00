@@ -32,20 +32,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Wait until artifact visible to the Pages service
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.run_id }}
-        run: |
-          sleep 20
-          for i in 1 2 3 4 5; do
-            sz=$(gh api "repos/${{ github.repository }}/actions/runs/$RUN_ID/artifacts" --jq '[.artifacts[] | select(.name=="github-pages") | .size_in_bytes] | add // 0' 2>/dev/null || echo 0)
-            echo "attempt $i: artifact size=$sz"
-            if [ "$sz" -gt 0 ]; then exit 0; fi
-            sleep 10
-          done
-          echo "artifact still not visible, continuing anyway"
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -54,7 +40,4 @@ jobs:
         with:
           path: .
       - id: deployment
-        uses: actions/deploy-pages@v4
-      - name: Retry once if deploy failed
-        if: failure() && steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
