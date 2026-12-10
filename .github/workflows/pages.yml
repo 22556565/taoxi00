@@ -3,6 +3,18 @@ name: Deploy pages
 on:
   push:
     branches: [main]
+    paths:
+      - "Packages"
+      - "Packages.gz"
+      - "Packages.bz2"
+      - "Release"
+      - "index.html"
+      - "sileo-featured.json"
+      - "CydiaIcon.png"
+      - "CNAME"
+      - "assets/**"
+      - ".nojekyll"
+      - "404.html"
   workflow_dispatch:
 
 permissions:
@@ -13,7 +25,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
