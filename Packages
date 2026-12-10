@@ -1,0 +1,19 @@
+Package: com.taoxi.touchclicker
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Maintainer: Taoxi
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/TouchClicker-0.1.2-roothide-iphoneos-arm64e.deb
+Size: 127442
+MD5sum: 13105154b8a490e7b6a102210acd5efb
+SHA1: 85a6a7cf9eb77054b8a92f72a8cb5e1ee1a25aa5
+SHA256: e5501b21ae0910d637e7d502474c39949406633d2fae2df83583164c1f9b0bbb
+Section: Taoxi-Tweaks
+Homepage: https://22556565.github.io/taoxi00
+Description: 如果注定无缘，那相遇的意义是
+Author: Taoxi
+Icon: https://22556565.github.io/taoxi00/icon/touchclicker.png
+Name: TouchClicker
+Sileodepiction: https://22556565.github.io/taoxi00/sileodepiction/touchclicker/js.json
+
